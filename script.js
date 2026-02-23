@@ -2,7 +2,7 @@
 
 // ------------------------------------------------------------------
 // Auto-detect the correct local IP to prevent router blocking
-const BACKEND_URL = window.location.protocol === "file:" ? "http://127.0.0.1:8000" : window.location.origin;
+const BACKEND_URL = window.location.protocol === "file:" ? "http://212.150.193.66:8000" : window.location.origin;
 // ------------------------------------------------------------------
 
 const MANIFEST_URL = `${BACKEND_URL}/hls/movies.json`; 
